@@ -1,0 +1,7 @@
+SpeechRecognition
+pydub
+requests
+pillow
+monsterapi
+pyaudio
+pyttsx3
